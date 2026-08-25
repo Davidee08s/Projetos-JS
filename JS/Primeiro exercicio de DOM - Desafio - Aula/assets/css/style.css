@@ -1,0 +1,114 @@
+/*FORNECER PARA OS ALUNOS A FORMATAÇÃO*/
+
+/* Reset básico e fontes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  padding: 20px;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+/* Cabeçalho */
+#cabecalho-perfil {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#nome-usuario {
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.bio {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Seção de Habilidades */
+.habilidades-container {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.habilidades-container h2 {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.habilidades-container ul {
+  list-style: none;
+}
+
+.item-habilidade {
+  background-color: #eef2f5;
+  color: #4a5568;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  border-left: 4px solid #3498db;
+  font-weight: 500;
+}
+
+/* Formulário de Preferências */
+#form-preferencias {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#form-preferencias h3 {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+label input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* Botões */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 10px;
+}
+
+.btn-principal {
+  background-color: #3498db;
+  color: #ffffff;
+  width: 100%;
+}
+
+.btn-principal:hover {
+  background-color: #2980b9;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <style>
+        body{
+            transition: background 1s ease;
+            transition: color 2s ease;
+        }
+        div{
+            background: blue;
+            color: white;
+            width: 200px;
+            height: 200px;
+            text-align: center;
+
+        }
+         
+    </style>
+</head>
+<body>
+    <input type="radio" name = "perfil" value = "dark" onclick="mudarCor('#333','red','grey')">Modo Dark
+    <input type="radio" name = "perfil" value = "Light" onclick="mudarCor('#fff','black ','green')"> Modo Light
+    <input type="radio"name = "perfil" value = "Contraste"onclick="mudarCor('black','red', 'blue')"> Modo Auto Contraste
+
+    <div id = "conteudo">
+        Conteudo Pagina!
+    </div>
+     
+
+</body>
+
+<script>
+    function mudarCor(corFundo , corTexto, corDiv){
+        document.body.style.background = corFundo
+        document.body.style.color = corTexto
+        document.getElementById('conteudo').style.background = corDiv
+
+    }
+</script>
+</html>

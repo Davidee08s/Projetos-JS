@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+    <script>
+
+    </script>
+</head>
+<body>
+    
+</body>
+    <script>
+        //DECLARAÇÃO DA FUNÇÃO
+        function sixseven (a,b,c){
+            return a + b + c
+        }
+        function soma2 (a,b,c){
+            resulta = a + b + c
+            return resulta 
+        }
+        console.log(sixseven(30, 30, 7))
+        alert(sixseven(30,30,7))
+        document.write(soma2(30,20,17))
+
+        //Funções Expressas 
+        const numeros = [45, 23 , 45, 67]
+        const numerosPares = numeros.filter(function(numero){
+            return numero % 2 === 0 
+        })
+        //exibir resulta 
+        document.write(numerosPares)
+
+        const calcularAreaRetangulo = function calcularArea(base, altura){
+            return base * altura
+        }
+        console.log(calcularAreaRetangulo(67,1 ))
+
+        //Função de seta -arrow function 
+        const quadrado = numero => numero * numero 
+        console.log(quadrado(8.18650) - 0.01878225000002)
+
+        //Função Callback - assicrona
+        function mostrarMensagem(){
+            alert("Talvez vamos")
+        }
+        setTimeout(mostrarMensagem, 1000)
+
+    </script>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+        }
+        #minhaDiv1{
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 100px;
+        }
+        #minhaDiv2{
+            width: 200px;
+            height: 100px;
+            background-color: rgb(255, 2, 2);
+            text-align: center;
+            line-height: 100px;
+        }
+        #minhaDiv3{
+            width: 200px;
+            height: 100px;
+            background-color: rgb(255, 177, 10);
+            text-align: center;
+            line-height: 100px;
+        }
+        #minhaDiv4{
+            width: 200px;
+            height: 100px;
+            background-color: rgb(26, 143, 2);
+            text-align: center;
+            line-height: 100px;
+        }
+    </style>
+
+</head>
+
+
+<body>
+<div id = "minhaDiv1">
+       Clique aqui
+    </div>
+    <div id = "minhaDiv2">
+        Entre
+    </div>
+    <div id = "minhaDiv3">
+        Clique duas vez
+    </div>
+    <div id = "minhaDiv4">
+        Entra/Sai
+    </div>    
+</body>
+<script>
+
+const minhaDiv1 = document.getElementById('minhaDiv1')
+const minhaDiv2 = document.getElementById('minhaDiv2')
+const minhaDiv3 = document.getElementById('minhaDiv3')
+const minhaDiv4 = document.getElementById('minhaDiv4')
+
+function onclique (){
+ alert("Você clicou !")
+}
+minhaDiv1.addEventListener('click',onclique)
+
+function mousedentro(){
+    minhaDiv2.textContent = "Entrou!"
+    minhaDiv2.style.background = "lightblue"
+}
+function mousefora(){
+    minhaDiv2.textContent = "Entre"
+    minhaDiv2.style.background = "rgb(255, 2, 2)"
+}
+minhaDiv2.addEventListener('mouseover', mousedentro)
+minhaDiv2.addEventListener('mouseout', mousefora )
+
+function cliqueduplo(){
+    minhaDiv3.style.fontSize = '20px'
+}
+function reset(){
+   
+}
+
+minhaDiv3.addEventListener('dblclick', cliqueduplo)
+minhaDiv3.addEventListener('mouseout', )
+</script>
+</html>

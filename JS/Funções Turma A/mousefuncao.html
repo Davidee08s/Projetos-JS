@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Função</title>
+    <style>
+        #minhaDiv{
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div id = "minhaDiv">
+        Passe o mouse aqui
+    </div>
+    
+</body>
+    <script>
+        
+
+        const minhaDiv = document.getElementById('minhaDiv')
+
+        function quandoMouseEntrar(){
+            minhaDiv.style.background = "lightgreen"
+            minhaDiv.textContent = "Mouse dentro"
+            
+
+        }
+
+        function quandoMouseSair(){
+            minhaDiv.style.background = "Red"
+            minhaDiv.textContent = "Mouse Fora"
+        }
+
+        function mousestand(){
+         minhaDiv.textContent = "Passe o mouse aqui"
+         minhaDiv.style.background = "lightblue"
+        }setTimeout(mousestand, 3000)
+
+        minhaDiv.addEventListener('mouseover', quandoMouseEntrar)
+        minhaDiv.addEventListener('mouseout', quandoMouseSair)
+        minhaDiv.addEventListener('mousestand', mousestand)
+        
+        
+
+
+
+    </script>
+</html>
